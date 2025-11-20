@@ -1,0 +1,1 @@
+Ejercicio: Extiende el sistema de biblioteca agregando funcionalidades como: búsqueda avanzada por múltiples criterios, sistema de usuarios con historial de préstamos, cálculo de multas por retrasos, y reportes de popularidad de libros. Usa destructuring, métodos modernos de arrays y objetos para implementar estas características.
